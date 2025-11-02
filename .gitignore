@@ -1,0 +1,10 @@
+
+#Node Modules
+**/node_modules
+node_modules/
+
+#VsCode settings
+.vscode/
+
+#Environment files
+.env
